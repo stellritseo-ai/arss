@@ -11,20 +11,29 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as AirDuctCleaningRouteImport } from './routes/air-duct-cleaning'
+import { Route as AllenTxRouteImport } from './routes/allen-tx'
 import { Route as ArlingtonTxRouteImport } from './routes/arlington-tx'
 import { Route as CapabilitiesRouteImport } from './routes/capabilities'
+import { Route as CarrolltonTxRouteImport } from './routes/carrollton-tx'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DallasTxRouteImport } from './routes/dallas-tx'
 import { Route as FireDamageServicesRouteImport } from './routes/fire-damage-services'
+import { Route as FortWorthTxRouteImport } from './routes/fort-worth-tx'
 import { Route as FriscoTxRouteImport } from './routes/frisco-tx'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as GeneralConstructionServicesRouteImport } from './routes/general-construction-services'
 import { Route as IrvingTxRouteImport } from './routes/irving-tx'
+import { Route as LewisvilleTxRouteImport } from './routes/lewisville-tx'
+import { Route as MckinneyTxRouteImport } from './routes/mckinney-tx'
 import { Route as PlanoTxRouteImport } from './routes/plano-tx'
 import { Route as RemodelingRenovationServicesRouteImport } from './routes/remodeling-renovation-services'
 import { Route as RenovationAndFacilityUpgradesRouteImport } from './routes/renovation-and-facility-upgrades'
 import { Route as RequestInspectionRouteImport } from './routes/request-inspection'
 import { Route as ReviewsRouteImport } from './routes/reviews'
+import { Route as RichardsonTxRouteImport } from './routes/richardson-tx'
+import { Route as WaterExtractionAndDryingRouteImport } from './routes/water-extraction-and-drying'
+import { Route as WaterproofingRouteImport } from './routes/waterproofing'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -36,6 +45,16 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AirDuctCleaningRoute = AirDuctCleaningRouteImport.update({
+  id: '/air-duct-cleaning',
+  path: '/air-duct-cleaning',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AllenTxRoute = AllenTxRouteImport.update({
+  id: '/allen-tx',
+  path: '/allen-tx',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ArlingtonTxRoute = ArlingtonTxRouteImport.update({
   id: '/arlington-tx',
   path: '/arlington-tx',
@@ -44,6 +63,11 @@ const ArlingtonTxRoute = ArlingtonTxRouteImport.update({
 const CapabilitiesRoute = CapabilitiesRouteImport.update({
   id: '/capabilities',
   path: '/capabilities',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CarrolltonTxRoute = CarrolltonTxRouteImport.update({
+  id: '/carrollton-tx',
+  path: '/carrollton-tx',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ContactRoute = ContactRouteImport.update({
@@ -59,6 +83,11 @@ const DallasTxRoute = DallasTxRouteImport.update({
 const FireDamageServicesRoute = FireDamageServicesRouteImport.update({
   id: '/fire-damage-services',
   path: '/fire-damage-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FortWorthTxRoute = FortWorthTxRouteImport.update({
+  id: '/fort-worth-tx',
+  path: '/fort-worth-tx',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FriscoTxRoute = FriscoTxRouteImport.update({
@@ -80,6 +109,16 @@ const GeneralConstructionServicesRoute =
 const IrvingTxRoute = IrvingTxRouteImport.update({
   id: '/irving-tx',
   path: '/irving-tx',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LewisvilleTxRoute = LewisvilleTxRouteImport.update({
+  id: '/lewisville-tx',
+  path: '/lewisville-tx',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MckinneyTxRoute = MckinneyTxRouteImport.update({
+  id: '/mckinney-tx',
+  path: '/mckinney-tx',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlanoTxRoute = PlanoTxRouteImport.update({
@@ -109,136 +148,215 @@ const ReviewsRoute = ReviewsRouteImport.update({
   path: '/reviews',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RichardsonTxRoute = RichardsonTxRouteImport.update({
+  id: '/richardson-tx',
+  path: '/richardson-tx',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WaterExtractionAndDryingRoute =
+  WaterExtractionAndDryingRouteImport.update({
+    id: '/water-extraction-and-drying',
+    path: '/water-extraction-and-drying',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WaterproofingRoute = WaterproofingRouteImport.update({
+  id: '/waterproofing',
+  path: '/waterproofing',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/air-duct-cleaning': typeof AirDuctCleaningRoute
+  '/allen-tx': typeof AllenTxRoute
   '/arlington-tx': typeof ArlingtonTxRoute
   '/capabilities': typeof CapabilitiesRoute
+  '/carrollton-tx': typeof CarrolltonTxRoute
   '/contact': typeof ContactRoute
   '/dallas-tx': typeof DallasTxRoute
   '/fire-damage-services': typeof FireDamageServicesRoute
+  '/fort-worth-tx': typeof FortWorthTxRoute
   '/frisco-tx': typeof FriscoTxRoute
   '/gallery': typeof GalleryRoute
   '/general-construction-services': typeof GeneralConstructionServicesRoute
   '/irving-tx': typeof IrvingTxRoute
+  '/lewisville-tx': typeof LewisvilleTxRoute
+  '/mckinney-tx': typeof MckinneyTxRoute
   '/plano-tx': typeof PlanoTxRoute
   '/remodeling-renovation-services': typeof RemodelingRenovationServicesRoute
   '/renovation-and-facility-upgrades': typeof RenovationAndFacilityUpgradesRoute
   '/request-inspection': typeof RequestInspectionRoute
   '/reviews': typeof ReviewsRoute
+  '/richardson-tx': typeof RichardsonTxRoute
+  '/water-extraction-and-drying': typeof WaterExtractionAndDryingRoute
+  '/waterproofing': typeof WaterproofingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/air-duct-cleaning': typeof AirDuctCleaningRoute
+  '/allen-tx': typeof AllenTxRoute
   '/arlington-tx': typeof ArlingtonTxRoute
   '/capabilities': typeof CapabilitiesRoute
+  '/carrollton-tx': typeof CarrolltonTxRoute
   '/contact': typeof ContactRoute
   '/dallas-tx': typeof DallasTxRoute
   '/fire-damage-services': typeof FireDamageServicesRoute
+  '/fort-worth-tx': typeof FortWorthTxRoute
   '/frisco-tx': typeof FriscoTxRoute
   '/gallery': typeof GalleryRoute
   '/general-construction-services': typeof GeneralConstructionServicesRoute
   '/irving-tx': typeof IrvingTxRoute
+  '/lewisville-tx': typeof LewisvilleTxRoute
+  '/mckinney-tx': typeof MckinneyTxRoute
   '/plano-tx': typeof PlanoTxRoute
   '/remodeling-renovation-services': typeof RemodelingRenovationServicesRoute
   '/renovation-and-facility-upgrades': typeof RenovationAndFacilityUpgradesRoute
   '/request-inspection': typeof RequestInspectionRoute
   '/reviews': typeof ReviewsRoute
+  '/richardson-tx': typeof RichardsonTxRoute
+  '/water-extraction-and-drying': typeof WaterExtractionAndDryingRoute
+  '/waterproofing': typeof WaterproofingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
+  '/air-duct-cleaning': typeof AirDuctCleaningRoute
+  '/allen-tx': typeof AllenTxRoute
   '/arlington-tx': typeof ArlingtonTxRoute
   '/capabilities': typeof CapabilitiesRoute
+  '/carrollton-tx': typeof CarrolltonTxRoute
   '/contact': typeof ContactRoute
   '/dallas-tx': typeof DallasTxRoute
   '/fire-damage-services': typeof FireDamageServicesRoute
+  '/fort-worth-tx': typeof FortWorthTxRoute
   '/frisco-tx': typeof FriscoTxRoute
   '/gallery': typeof GalleryRoute
   '/general-construction-services': typeof GeneralConstructionServicesRoute
   '/irving-tx': typeof IrvingTxRoute
+  '/lewisville-tx': typeof LewisvilleTxRoute
+  '/mckinney-tx': typeof MckinneyTxRoute
   '/plano-tx': typeof PlanoTxRoute
   '/remodeling-renovation-services': typeof RemodelingRenovationServicesRoute
   '/renovation-and-facility-upgrades': typeof RenovationAndFacilityUpgradesRoute
   '/request-inspection': typeof RequestInspectionRoute
   '/reviews': typeof ReviewsRoute
+  '/richardson-tx': typeof RichardsonTxRoute
+  '/water-extraction-and-drying': typeof WaterExtractionAndDryingRoute
+  '/waterproofing': typeof WaterproofingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/about'
+    | '/air-duct-cleaning'
+    | '/allen-tx'
     | '/arlington-tx'
     | '/capabilities'
+    | '/carrollton-tx'
     | '/contact'
     | '/dallas-tx'
     | '/fire-damage-services'
+    | '/fort-worth-tx'
     | '/frisco-tx'
     | '/gallery'
     | '/general-construction-services'
     | '/irving-tx'
+    | '/lewisville-tx'
+    | '/mckinney-tx'
     | '/plano-tx'
     | '/remodeling-renovation-services'
     | '/renovation-and-facility-upgrades'
     | '/request-inspection'
     | '/reviews'
+    | '/richardson-tx'
+    | '/water-extraction-and-drying'
+    | '/waterproofing'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/about'
+    | '/air-duct-cleaning'
+    | '/allen-tx'
     | '/arlington-tx'
     | '/capabilities'
+    | '/carrollton-tx'
     | '/contact'
     | '/dallas-tx'
     | '/fire-damage-services'
+    | '/fort-worth-tx'
     | '/frisco-tx'
     | '/gallery'
     | '/general-construction-services'
     | '/irving-tx'
+    | '/lewisville-tx'
+    | '/mckinney-tx'
     | '/plano-tx'
     | '/remodeling-renovation-services'
     | '/renovation-and-facility-upgrades'
     | '/request-inspection'
     | '/reviews'
+    | '/richardson-tx'
+    | '/water-extraction-and-drying'
+    | '/waterproofing'
   id:
     | '__root__'
     | '/'
     | '/about'
+    | '/air-duct-cleaning'
+    | '/allen-tx'
     | '/arlington-tx'
     | '/capabilities'
+    | '/carrollton-tx'
     | '/contact'
     | '/dallas-tx'
     | '/fire-damage-services'
+    | '/fort-worth-tx'
     | '/frisco-tx'
     | '/gallery'
     | '/general-construction-services'
     | '/irving-tx'
+    | '/lewisville-tx'
+    | '/mckinney-tx'
     | '/plano-tx'
     | '/remodeling-renovation-services'
     | '/renovation-and-facility-upgrades'
     | '/request-inspection'
     | '/reviews'
+    | '/richardson-tx'
+    | '/water-extraction-and-drying'
+    | '/waterproofing'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
+  AirDuctCleaningRoute: typeof AirDuctCleaningRoute
+  AllenTxRoute: typeof AllenTxRoute
   ArlingtonTxRoute: typeof ArlingtonTxRoute
   CapabilitiesRoute: typeof CapabilitiesRoute
+  CarrolltonTxRoute: typeof CarrolltonTxRoute
   ContactRoute: typeof ContactRoute
   DallasTxRoute: typeof DallasTxRoute
   FireDamageServicesRoute: typeof FireDamageServicesRoute
+  FortWorthTxRoute: typeof FortWorthTxRoute
   FriscoTxRoute: typeof FriscoTxRoute
   GalleryRoute: typeof GalleryRoute
   GeneralConstructionServicesRoute: typeof GeneralConstructionServicesRoute
   IrvingTxRoute: typeof IrvingTxRoute
+  LewisvilleTxRoute: typeof LewisvilleTxRoute
+  MckinneyTxRoute: typeof MckinneyTxRoute
   PlanoTxRoute: typeof PlanoTxRoute
   RemodelingRenovationServicesRoute: typeof RemodelingRenovationServicesRoute
   RenovationAndFacilityUpgradesRoute: typeof RenovationAndFacilityUpgradesRoute
   RequestInspectionRoute: typeof RequestInspectionRoute
   ReviewsRoute: typeof ReviewsRoute
+  RichardsonTxRoute: typeof RichardsonTxRoute
+  WaterExtractionAndDryingRoute: typeof WaterExtractionAndDryingRoute
+  WaterproofingRoute: typeof WaterproofingRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -257,6 +375,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/air-duct-cleaning': {
+      id: '/air-duct-cleaning'
+      path: '/air-duct-cleaning'
+      fullPath: '/air-duct-cleaning'
+      preLoaderRoute: typeof AirDuctCleaningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/allen-tx': {
+      id: '/allen-tx'
+      path: '/allen-tx'
+      fullPath: '/allen-tx'
+      preLoaderRoute: typeof AllenTxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/arlington-tx': {
       id: '/arlington-tx'
       path: '/arlington-tx'
@@ -269,6 +401,13 @@ declare module '@tanstack/react-router' {
       path: '/capabilities'
       fullPath: '/capabilities'
       preLoaderRoute: typeof CapabilitiesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/carrollton-tx': {
+      id: '/carrollton-tx'
+      path: '/carrollton-tx'
+      fullPath: '/carrollton-tx'
+      preLoaderRoute: typeof CarrolltonTxRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -290,6 +429,13 @@ declare module '@tanstack/react-router' {
       path: '/fire-damage-services'
       fullPath: '/fire-damage-services'
       preLoaderRoute: typeof FireDamageServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/fort-worth-tx': {
+      id: '/fort-worth-tx'
+      path: '/fort-worth-tx'
+      fullPath: '/fort-worth-tx'
+      preLoaderRoute: typeof FortWorthTxRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/frisco-tx': {
@@ -318,6 +464,20 @@ declare module '@tanstack/react-router' {
       path: '/irving-tx'
       fullPath: '/irving-tx'
       preLoaderRoute: typeof IrvingTxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lewisville-tx': {
+      id: '/lewisville-tx'
+      path: '/lewisville-tx'
+      fullPath: '/lewisville-tx'
+      preLoaderRoute: typeof LewisvilleTxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mckinney-tx': {
+      id: '/mckinney-tx'
+      path: '/mckinney-tx'
+      fullPath: '/mckinney-tx'
+      preLoaderRoute: typeof MckinneyTxRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/plano-tx': {
@@ -355,26 +515,56 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ReviewsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/richardson-tx': {
+      id: '/richardson-tx'
+      path: '/richardson-tx'
+      fullPath: '/richardson-tx'
+      preLoaderRoute: typeof RichardsonTxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/water-extraction-and-drying': {
+      id: '/water-extraction-and-drying'
+      path: '/water-extraction-and-drying'
+      fullPath: '/water-extraction-and-drying'
+      preLoaderRoute: typeof WaterExtractionAndDryingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/waterproofing': {
+      id: '/waterproofing'
+      path: '/waterproofing'
+      fullPath: '/waterproofing'
+      preLoaderRoute: typeof WaterproofingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
+  AirDuctCleaningRoute: AirDuctCleaningRoute,
+  AllenTxRoute: AllenTxRoute,
   ArlingtonTxRoute: ArlingtonTxRoute,
   CapabilitiesRoute: CapabilitiesRoute,
+  CarrolltonTxRoute: CarrolltonTxRoute,
   ContactRoute: ContactRoute,
   DallasTxRoute: DallasTxRoute,
   FireDamageServicesRoute: FireDamageServicesRoute,
+  FortWorthTxRoute: FortWorthTxRoute,
   FriscoTxRoute: FriscoTxRoute,
   GalleryRoute: GalleryRoute,
   GeneralConstructionServicesRoute: GeneralConstructionServicesRoute,
   IrvingTxRoute: IrvingTxRoute,
+  LewisvilleTxRoute: LewisvilleTxRoute,
+  MckinneyTxRoute: MckinneyTxRoute,
   PlanoTxRoute: PlanoTxRoute,
   RemodelingRenovationServicesRoute: RemodelingRenovationServicesRoute,
   RenovationAndFacilityUpgradesRoute: RenovationAndFacilityUpgradesRoute,
   RequestInspectionRoute: RequestInspectionRoute,
   ReviewsRoute: ReviewsRoute,
+  RichardsonTxRoute: RichardsonTxRoute,
+  WaterExtractionAndDryingRoute: WaterExtractionAndDryingRoute,
+  WaterproofingRoute: WaterproofingRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

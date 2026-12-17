@@ -13,12 +13,13 @@ import arssLogo from "../assets/logo.png";
 
 const footerServices = [
   { label: "Commercial Capabilities Statement", href: "/capabilities" },
-  { label: "Client Reviews & Testimonials", href: "/reviews" },
   { label: "Remodeling & Renovation Services", href: "/remodeling-renovation-services" },
   { label: "Fire Damage Restoration Services", href: "/fire-damage-services" },
+  { label: "Water Extraction and Drying", href: "/water-extraction-and-drying" },
+  { label: "Waterproofing Services", href: "/waterproofing" },
+  { label: "Air Duct Cleaning", href: "/air-duct-cleaning" },
   { label: "General Construction Services", href: "/general-construction-services" },
   { label: "Renovation and Facility Upgrades", href: "/renovation-and-facility-upgrades" },
-  { label: "Emergency Water & Soot Mitigation", href: "/#services" },
 ];
 
 const openingHours = [

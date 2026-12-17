@@ -13,6 +13,9 @@ import {
   ArrowRight,
   X,
   Layers,
+  Droplets,
+  Wind,
+  Umbrella,
 } from "lucide-react";
 import arssLogo from "../assets/logo.png";
 
@@ -37,7 +40,17 @@ const topContactItems = [
   },
 ];
 
-type IconKind = "shield" | "home" | "flame" | "building" | "sparkles" | "map-pin" | "layers";
+type IconKind =
+  | "shield"
+  | "home"
+  | "flame"
+  | "building"
+  | "sparkles"
+  | "map-pin"
+  | "layers"
+  | "umbrella"
+  | "wind"
+  | "droplets";
 
 interface NavSubItem {
   label: string;
@@ -126,6 +139,28 @@ const navItems: NavItem[] = [
         badge: "Turnkey",
         icon: "sparkles",
       },
+      {
+        label: "Waterproofing",
+        href: "/waterproofing",
+        desc: "Foundation membranes, French drains, basement & crawlspace sealing",
+        badge: "Moisture Shield",
+        icon: "umbrella",
+      },
+      {
+        label: "Air Duct Cleaning",
+        href: "/air-duct-cleaning",
+        desc: "HEPA vacuuming, rotary brushing & HVAC indoor air sanitization",
+        badge: "Clean Air",
+        icon: "wind",
+      },
+      {
+        label: "Water Extraction and Drying",
+        href: "/water-extraction-and-drying",
+        desc: "24/7 flood water removal, thermal mapping & structural drying",
+        badge: "24/7 Urgent",
+        icon: "droplets",
+        isOrange: true,
+      },
     ],
   },
   {
@@ -178,6 +213,48 @@ const navItems: NavItem[] = [
         badge: "Central DFW",
         icon: "map-pin",
       },
+      {
+        label: "Richardson TX",
+        href: "/richardson-tx",
+        desc: "Telecom Corridor restoration, waterproofing & remodeling",
+        badge: "North DFW",
+        icon: "map-pin",
+      },
+      {
+        label: "Carrollton TX",
+        href: "/carrollton-tx",
+        desc: "Castle Hills & NW DFW restoration & renovations",
+        badge: "NW DFW",
+        icon: "map-pin",
+      },
+      {
+        label: "McKinney TX",
+        href: "/mckinney-tx",
+        desc: "Collin County custom remodeling & storm recovery",
+        badge: "Collin Co",
+        icon: "map-pin",
+      },
+      {
+        label: "Ft Worth TX",
+        href: "/fort-worth-tx",
+        desc: "Tarrant County rapid dispatch & general contracting",
+        badge: "West DFW",
+        icon: "map-pin",
+      },
+      {
+        label: "Lewisville TX",
+        href: "/lewisville-tx",
+        desc: "Denton County water extraction, waterproofing & builds",
+        badge: "Denton Co",
+        icon: "map-pin",
+      },
+      {
+        label: "Allen TX",
+        href: "/allen-tx",
+        desc: "Twin Creeks & Allen residential luxury & restoration",
+        badge: "Collin Co",
+        icon: "map-pin",
+      },
     ],
   },
   {
@@ -206,6 +283,12 @@ function SubMenuIcon({ kind }: { kind: IconKind }) {
       return <MapPin size={15} strokeWidth={2.2} />;
     case "layers":
       return <Layers size={16} strokeWidth={2.2} />;
+    case "umbrella":
+      return <Umbrella size={16} strokeWidth={2.2} />;
+    case "wind":
+      return <Wind size={16} strokeWidth={2.2} />;
+    case "droplets":
+      return <Droplets size={16} strokeWidth={2.2} />;
     default:
       return null;
   }

@@ -413,16 +413,16 @@ html {
 }
 
 .ht-menu .sub-menu.sub-menu-services {
-  min-width: 650px;
-  max-width: 680px;
-  left: -70px;
+  min-width: 680px;
+  max-width: 720px;
+  left: -120px;
 }
 
 .ht-menu .sub-menu.sub-menu-areas {
-  min-width: 550px;
-  max-width: 580px;
+  min-width: 740px;
+  max-width: 780px;
   left: auto;
-  right: -50px;
+  right: -110px;
 }
 
 /* Hover bridge */
@@ -491,11 +491,29 @@ html {
   list-style: none;
 }
 
-.sub-menu.sub-menu-services .sub-menu-inner,
-.sub-menu.sub-menu-areas .sub-menu-inner {
+.sub-menu.sub-menu-services .sub-menu-inner {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 6px;
+}
+
+.sub-menu.sub-menu-areas .sub-menu-inner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.sub-menu.sub-menu-areas .sub-menu-link {
+  padding: 8px 10px;
+}
+
+.sub-menu.sub-menu-areas .sub-menu-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 11px;
+  line-height: 1.35;
 }
 
 .sub-menu.sub-menu-compact .sub-menu-inner {

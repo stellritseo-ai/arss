@@ -299,6 +299,9 @@ function RequestInspectionPage() {
                       >
                         <option value="remodeling">Luxury Residential Remodeling (Kitchen, Bath, Additions)</option>
                         <option value="fire-water-restoration">Emergency Water &amp; Fire Damage Restoration</option>
+                        <option value="water-extraction-drying">Water Extraction and Structural Drying (24/7)</option>
+                        <option value="waterproofing">Foundation, Basement &amp; Building Waterproofing</option>
+                        <option value="air-duct-cleaning">HVAC Air Duct &amp; Dryer Vent Cleaning</option>
                         <option value="commercial-finishout">Commercial Interior Finish-Out &amp; Drywall</option>
                         <option value="general-construction">General Construction &amp; Structural Framing</option>
                         <option value="roofing-exterior">Roofing, Trusses &amp; Exterior Reconstruction</option>

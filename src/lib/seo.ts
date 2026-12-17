@@ -79,6 +79,12 @@ export const organizationSchema = {
     { "@type": "City", name: "Frisco", addressRegion: "TX" },
     { "@type": "City", name: "Arlington", addressRegion: "TX" },
     { "@type": "City", name: "Irving", addressRegion: "TX" },
+    { "@type": "City", name: "Richardson", addressRegion: "TX" },
+    { "@type": "City", name: "Carrollton", addressRegion: "TX" },
+    { "@type": "City", name: "McKinney", addressRegion: "TX" },
+    { "@type": "City", name: "Fort Worth", addressRegion: "TX" },
+    { "@type": "City", name: "Lewisville", addressRegion: "TX" },
+    { "@type": "City", name: "Allen", addressRegion: "TX" },
     { "@type": "AdministrativeArea", name: "Dallas County, TX" },
     { "@type": "AdministrativeArea", name: "Collin County, TX" },
     { "@type": "AdministrativeArea", name: "Tarrant County, TX" },
@@ -126,6 +132,30 @@ export const organizationSchema = {
           "@type": "Service",
           name: "Renovation and Facility Upgrades",
           description: "Modern facility overhauls, mechanical upgrades, and municipal space modernization.",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Waterproofing",
+          description: "Foundation membranes, interior & exterior waterproofing, French drains, and crawlspace sealing.",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Air Duct Cleaning",
+          description: "Whole-home and commercial HVAC air duct cleaning, rotary brushing, and HEPA sanitization.",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Water Extraction and Drying",
+          description: "24/7 emergency flood water extraction, thermal moisture detection, and structural drying.",
         },
       },
     ],
