@@ -16,6 +16,8 @@ import {
   Droplets,
   Wind,
   Umbrella,
+  Waves,
+  Hammer,
 } from "lucide-react";
 import arssLogo from "../assets/logo.png";
 
@@ -50,7 +52,9 @@ type IconKind =
   | "layers"
   | "umbrella"
   | "wind"
-  | "droplets";
+  | "droplets"
+  | "waves"
+  | "hammer";
 
 interface NavSubItem {
   label: string;
@@ -160,6 +164,21 @@ const navItems: NavItem[] = [
         badge: "24/7 Urgent",
         icon: "droplets",
         isOrange: true,
+      },
+      {
+        label: "Water Damage Restoration",
+        href: "/water-damage-restoration",
+        desc: "Complete mitigation, sanitization, dehumidification & recovery",
+        badge: "24/7 Dispatch",
+        icon: "waves",
+        isOrange: true,
+      },
+      {
+        label: "Water Damage Reconstruction",
+        href: "/water-damage-reconstruction",
+        desc: "Structural framing, drywall, flooring & turnkey interior rebuilds",
+        badge: "Turnkey",
+        icon: "hammer",
       },
     ],
   },
@@ -289,6 +308,10 @@ function SubMenuIcon({ kind }: { kind: IconKind }) {
       return <Wind size={16} strokeWidth={2.2} />;
     case "droplets":
       return <Droplets size={16} strokeWidth={2.2} />;
+    case "waves":
+      return <Waves size={16} strokeWidth={2.2} />;
+    case "hammer":
+      return <Hammer size={16} strokeWidth={2.2} />;
     default:
       return null;
   }

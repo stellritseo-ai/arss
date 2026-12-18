@@ -25,8 +25,8 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { FloatingActions } from "../components/FloatingActions";
 
-import gal3Img from "../assets/gal3.jpg";
-import gal5Img from "../assets/gal5.jpg";
+import remodelingBathroomImg from "../assets/services/remodeling-bathroom.jpg";
+import remodelingKitchenImg from "../assets/services/remodeling-kitchen.jpg";
 import gal6Img from "../assets/gal6.jpg";
 import heroImg from "../assets/hero.jpg";
 
@@ -292,8 +292,8 @@ function RemodelingRenovationServicesPage() {
             <div className="rem-feature-card">
               <div className="rem-fc-img-box">
                 <img
-                  src={gal3Img}
-                  alt="Spa-inspired master bathroom renovation by ARSS Construction"
+                  src={remodelingBathroomImg}
+                  alt="Spa-inspired master bathroom renovation with frameless shower and freestanding tub by ARSS Construction"
                   className="rem-fc-img"
                 />
                 <div className="rem-fc-badge">
@@ -327,8 +327,8 @@ function RemodelingRenovationServicesPage() {
             <div className="rem-feature-card">
               <div className="rem-fc-img-box">
                 <img
-                  src={gal5Img}
-                  alt="Chef kitchen remodeling and custom island installation by ARSS Construction"
+                  src={remodelingKitchenImg}
+                  alt="Chef kitchen remodeling with custom shaker cabinetry and quartz waterfall island by ARSS Construction"
                   className="rem-fc-img"
                 />
                 <div className="rem-fc-badge rem-fc-badge-amber">

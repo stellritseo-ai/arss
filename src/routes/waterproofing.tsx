@@ -28,11 +28,13 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { FloatingActions } from "../components/FloatingActions";
 
-// Newly generated unbranded photorealistic waterproofing hero + clean gallery photography
+// 100% Waterproofing dedicated imagery (including client field photography)
 import waterproofingHeroImg from "../assets/services/waterproofing-hero.jpg";
-import luxuryBasementImg from "../assets/gallery/bigstock-Basement-in-luxury-home-with-b-18131438-2048x1365-1.jpg";
-import foundationSiteImg from "../assets/gallery/425f8991daa4983b80659cdb66ceb253.jpg";
-import evaluationImg from "../assets/gallery/Depositphotos_11106229_l-2015.jpg";
+import waterproofingInteriorImg from "../assets/services/waterproofing-interior.jpg";
+import waterproofingRoofRollerImg from "../assets/services/waterproofing-roof-roller.jpg";
+import waterproofingSprayMembraneImg from "../assets/services/waterproofing-spray-membrane.jpg";
+import waterproofingBackerRodImg from "../assets/services/waterproofing-backer-rod.jpg";
+import waterproofingJointCaulkingImg from "../assets/services/waterproofing-joint-caulking.jpg";
 
 export const Route = createFileRoute("/waterproofing")({
   head: buildPageHead({
@@ -311,8 +313,8 @@ function WaterproofingPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={waterproofingHeroImg}
-                  alt="Exterior foundation waterproofing membrane and dimpled drainage board"
+                  src={waterproofingRoofRollerImg}
+                  alt="Technicians rolling reflective white elastomeric waterproofing membrane across a concrete roof deck"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">01</div>
@@ -321,14 +323,14 @@ function WaterproofingPage() {
                 <div className="gc-pillar-icon-box">
                   <Umbrella size={22} />
                 </div>
-                <h3 className="gc-pillar-title">Exterior Foundation &amp; Drainage</h3>
+                <h3 className="gc-pillar-title">Roof, Terrace &amp; Foundation Coatings</h3>
                 <p className="gc-pillar-desc">
-                  Stopping groundwater outside the envelope is the gold standard. We apply flexible waterproof membranes, protective dimpled mats, and deep French drains at the footing.
+                  Stopping water outside the envelope is the gold standard. We apply multi-coat elastomeric roof coatings, exterior foundation membranes, and deep footing French drains.
                 </p>
                 <div className="gc-pillar-features">
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>Seamless Elastomeric Membrane Systems</span>
+                    <span>Reflective Elastomeric Roof &amp; Deck Coatings</span>
                   </div>
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
@@ -345,8 +347,8 @@ function WaterproofingPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={luxuryBasementImg}
-                  alt="Dry finished waterproofed basement and interior living space"
+                  src={waterproofingSprayMembraneImg}
+                  alt="Specialist spray-applying seamless commercial waterproofing membrane across flat roof and parapet walls"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">02</div>
@@ -355,22 +357,22 @@ function WaterproofingPage() {
                 <div className="gc-pillar-icon-box">
                   <Droplets size={22} />
                 </div>
-                <h3 className="gc-pillar-title">Interior Sealing &amp; Crawlspaces</h3>
+                <h3 className="gc-pillar-title">Spray-Applied Seamless Membranes</h3>
                 <p className="gc-pillar-desc">
-                  Keep lower levels, wine cellars, and pier-and-beam crawlspaces dry and odor-free with epoxy/polyurethane crack injection, perimeter channels, and vapor barriers.
+                  Monolithic spray-applied polyurea and elastomeric membranes wrap parapets, transitions, flashings, and below-grade walls with zero seams for water to penetrate.
                 </p>
                 <div className="gc-pillar-features">
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>High-Pressure Structural Crack Injection</span>
+                    <span>Seamless Parapet &amp; Flashing Encapsulation</span>
                   </div>
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>20-Mil Reinforced Vapor Encapsulation</span>
+                    <span>20-Mil Reinforced Basement Vapor Barriers</span>
                   </div>
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>Battery-Backed Sump Pump Installation</span>
+                    <span>Battery-Backed Sump Pump Integration</span>
                   </div>
                 </div>
               </div>
@@ -379,8 +381,8 @@ function WaterproofingPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={foundationSiteImg}
-                  alt="Structural envelope waterproofing for commercial and residential builds"
+                  src={waterproofingJointCaulkingImg}
+                  alt="Precision tooling of elastomeric waterproof sealant along brick-to-concrete expansion joint"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">03</div>
@@ -389,24 +391,104 @@ function WaterproofingPage() {
                 <div className="gc-pillar-icon-box">
                   <Wrench size={22} />
                 </div>
-                <h3 className="gc-pillar-title">Wet Areas, Balconies &amp; Envelopes</h3>
+                <h3 className="gc-pillar-title">Expansion Joints &amp; Masonry Sealing</h3>
                 <p className="gc-pillar-desc">
-                  Complete architectural waterproofing for walk-in showers, rooftop terraces, balconies, retaining walls, and commercial masonry facades across North Texas.
+                  Precision backer rod installation, clean tape-masked polyurethane joint caulking, structural crack sealing, and breathable masonry repellents for brick and concrete facades.
                 </p>
                 <div className="gc-pillar-features">
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>Balcony, Deck &amp; Terrace Traffic Coatings</span>
+                    <span>Closed-Cell Backer Rod &amp; Expansion Joint Prep</span>
                   </div>
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>Shower Pan &amp; Wet-Room Membrane Sealing</span>
+                    <span>Clean Tooled Elastomeric Sealant Beads</span>
                   </div>
                   <div className="gc-pf-item">
                     <CheckCircle2 size={14} className="text-amber-500" />
-                    <span>Breathable Masonry &amp; Stucco Water Repellents</span>
+                    <span>Brick, Concrete &amp; Stucco Envelope Protection</span>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3.5 Field Waterproofing Showcase */}
+      <section className="wp-field-section">
+        <div className="gc-container">
+          <div className="gc-section-header">
+            <div className="gc-section-kicker">
+              <span className="gc-kicker-dot" />
+              <span>WATERPROOFING WORK IN ACTION</span>
+            </div>
+            <h2 className="gc-section-title">
+              Precision Application Across Roofs, Parapets &amp; Masonry Joints
+            </h2>
+            <p className="gc-section-lead-text">
+              Every waterproofing detail—from roller-applied elastomeric roof decks and spray membranes to backer rod prep and cleanly tooled expansion joints—is executed with commercial discipline.
+            </p>
+          </div>
+
+          <div className="wp-field-grid">
+            <div className="wp-field-card">
+              <div className="wp-field-img-wrap">
+                <img
+                  src={waterproofingRoofRollerImg}
+                  alt="Roller-applied elastomeric roof deck waterproofing coating"
+                  className="wp-field-img"
+                />
+                <span className="wp-field-tag">Roof &amp; Deck Coating</span>
+              </div>
+              <div className="wp-field-caption">
+                <h4>Reflective Elastomeric Roof Coating</h4>
+                <p>Multi-coat waterproof membrane rolled evenly across flat concrete roofs and terraces.</p>
+              </div>
+            </div>
+
+            <div className="wp-field-card">
+              <div className="wp-field-img-wrap">
+                <img
+                  src={waterproofingSprayMembraneImg}
+                  alt="Spray-applied seamless polyurea waterproofing membrane on commercial roof parapet"
+                  className="wp-field-img"
+                />
+                <span className="wp-field-tag">Spray Membrane</span>
+              </div>
+              <div className="wp-field-caption">
+                <h4>Seamless Parapet &amp; Slab Spraying</h4>
+                <p>Continuous high-build liquid membrane sealing roof-to-wall joints and masonry blocks.</p>
+              </div>
+            </div>
+
+            <div className="wp-field-card">
+              <div className="wp-field-img-wrap">
+                <img
+                  src={waterproofingBackerRodImg}
+                  alt="Installing closed-cell foam backer rod into vertical brick masonry expansion joint"
+                  className="wp-field-img wp-field-img-portrait"
+                />
+                <span className="wp-field-tag">Joint Preparation</span>
+              </div>
+              <div className="wp-field-caption">
+                <h4>Brick Expansion Joint Backer Rod</h4>
+                <p>Proper joint-depth control with closed-cell foam rod prevents three-sided sealant failure.</p>
+              </div>
+            </div>
+
+            <div className="wp-field-card">
+              <div className="wp-field-img-wrap">
+                <img
+                  src={waterproofingJointCaulkingImg}
+                  alt="Cleanly masked and tooled elastomeric waterproof caulking along brick and concrete joint"
+                  className="wp-field-img wp-field-img-portrait"
+                />
+                <span className="wp-field-tag">Sealant Tooling</span>
+              </div>
+              <div className="wp-field-caption">
+                <h4>Precision Caulking &amp; Joint Tooling</h4>
+                <p>Tape-masked, smoothly tooled commercial polyurethane sealant along perimeter transitions.</p>
               </div>
             </div>
           </div>
@@ -452,8 +534,8 @@ function WaterproofingPage() {
           <div className="gc-eval-card">
             <div className="gc-eval-img-col">
               <img
-                src={evaluationImg}
-                alt="Moisture mapping and foundation waterproofing diagnostic inspection"
+                src={waterproofingInteriorImg}
+                alt="Dry encapsulated concrete foundation interior with clean moisture vapor barrier and drainage"
                 className="gc-eval-img"
               />
               <div className="gc-eval-img-overlay" />

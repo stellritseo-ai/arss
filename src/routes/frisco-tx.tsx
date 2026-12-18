@@ -31,7 +31,7 @@ import { FloatingActions } from "../components/FloatingActions";
 // Gallery images from src/assets/gallery/
 import heroLivingImg from "../assets/gallery/1679431385_en-idei-club-p-plan-renovation-dizain-krasivo-50.jpg";
 import luxuryBasementImg from "../assets/gallery/bigstock-Basement-in-luxury-home-with-b-18131438-2048x1365-1.jpg";
-import waterSplashImg from "../assets/gallery/splash.jpg";
+import waterSplashImg from "../assets/services/water-extraction-hero.jpg";
 import fireRepairImg from "../assets/gallery/fire-damage-restoration-services.jpg";
 import kitchenRemodelImg from "../assets/gallery/1678008072_en-idei-club-p-home-remodeling-dizain-28.jpg";
 import exteriorRemodelImg from "../assets/gallery/BEST-HOME-IMPROVEMENT-IDEAS-FOR-2022.jpg";

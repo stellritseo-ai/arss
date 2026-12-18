@@ -12,9 +12,10 @@ import {
 import arssLogo from "../assets/logo.png";
 
 const footerServices = [
-  { label: "Commercial Capabilities Statement", href: "/capabilities" },
   { label: "Remodeling & Renovation Services", href: "/remodeling-renovation-services" },
   { label: "Fire Damage Restoration Services", href: "/fire-damage-services" },
+  { label: "Water Damage Restoration", href: "/water-damage-restoration" },
+  { label: "Water Damage Reconstruction", href: "/water-damage-reconstruction" },
   { label: "Water Extraction and Drying", href: "/water-extraction-and-drying" },
   { label: "Waterproofing Services", href: "/waterproofing" },
   { label: "Air Duct Cleaning", href: "/air-duct-cleaning" },

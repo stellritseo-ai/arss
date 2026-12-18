@@ -31,7 +31,7 @@ import { FloatingActions } from "../components/FloatingActions";
 // Gallery images from src/assets/gallery/
 import heroLivingImg from "../assets/gallery/Fireplace-Sofas-Living-Room-Beams-High-Ceiling-Mid-Century-House-Lincoln-Massachusetts.jpg";
 import portfolioShowcaseImg from "../assets/gallery/portfolio-5-1.jpg";
-import waterSplashImg from "../assets/gallery/splash.jpg";
+import waterSplashImg from "../assets/services/water-extraction-hero.jpg";
 import fireRepairImg from "../assets/gallery/fire-damage-restoration-services.jpg";
 import moldServicesImg from "../assets/gallery/black-Mold-services.jpg";
 import kitchenRemodelImg from "../assets/gallery/1678008072_en-idei-club-p-home-remodeling-dizain-28.jpg";

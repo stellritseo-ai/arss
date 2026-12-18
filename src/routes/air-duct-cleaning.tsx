@@ -27,11 +27,10 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { FloatingActions } from "../components/FloatingActions";
 
-// Newly generated unbranded photorealistic air duct cleaning hero + clean supporting imagery
+// 100% Air Duct Cleaning dedicated unbranded imagery
 import airDuctHeroImg from "../assets/services/air-duct-hero.jpg";
-import cleanInteriorImg from "../assets/gallery/Fireplace-Sofas-Living-Room-Beams-High-Ceiling-Mid-Century-House-Lincoln-Massachusetts.jpg";
-import portfolioCleanImg from "../assets/gallery/portfolio-5-1.jpg";
-import inspectionImg from "../assets/gallery/Depositphotos_11106229_l-2015.jpg";
+import airDuctInteriorImg from "../assets/services/air-duct-interior.jpg";
+import airDuctHvacImg from "../assets/services/air-duct-hvac-system.jpg";
 
 export const Route = createFileRoute("/air-duct-cleaning")({
   head: buildPageHead({
@@ -344,8 +343,8 @@ function AirDuctCleaningPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={cleanInteriorImg}
-                  alt="Clean bright modern home living room with purified indoor air quality"
+                  src={airDuctInteriorImg}
+                  alt="Spotless freshly cleaned gleaming galvanized sheet-metal HVAC air duct interior"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">02</div>
@@ -378,8 +377,8 @@ function AirDuctCleaningPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={portfolioCleanImg}
-                  alt="Clean renovated modern residential home protected by dryer vent and duct maintenance"
+                  src={airDuctHvacImg}
+                  alt="Clean galvanized HVAC trunk lines, insulated flex ducts, and sanitized air handler mechanical system"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">03</div>
@@ -451,8 +450,8 @@ function AirDuctCleaningPage() {
           <div className="gc-eval-card">
             <div className="gc-eval-img-col">
               <img
-                src={inspectionImg}
-                alt="Indoor air duct visual inspection and airflow diagnostic check"
+                src={airDuctInteriorImg}
+                alt="Photo-verified spotless galvanized HVAC air duct shaft interior after HEPA cleaning"
                 className="gc-eval-img"
               />
               <div className="gc-eval-img-overlay" />

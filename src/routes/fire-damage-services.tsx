@@ -30,7 +30,7 @@ import fireHeroImg from "../assets/gallery/fire.jpg";
 import fireRestorationImg from "../assets/gallery/fire-damage-restoration-services.jpg";
 import fireInspectImg from "../assets/gallery/Depositphotos_11106229_l-2015.jpg";
 import fireCleanupImg from "../assets/gallery/iStock-1133151524-1-1536x1024-1.jpg";
-import fireSplashImg from "../assets/gallery/splash.jpg";
+import fireSplashImg from "../assets/services/water-extraction-hero.jpg";
 import fireExtinguisherImg from "../assets/gallery/What-You-Need-to-Know-About-Water-Fire-Extinguishers-500x383@2x.jpg";
 
 export const Route = createFileRoute("/fire-damage-services")({

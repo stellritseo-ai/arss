@@ -44,6 +44,8 @@ const serviceOptions = [
   { value: "", label: "-- Please Select Required Service --" },
   { value: "remodeling", label: "Remodeling & Renovation Services" },
   { value: "fire", label: "Fire Damage Restoration Services" },
+  { value: "water-restoration", label: "Water Damage Restoration" },
+  { value: "water-reconstruction", label: "Water Damage Reconstruction" },
   { value: "water-extraction", label: "Water Extraction and Drying" },
   { value: "waterproofing", label: "Waterproofing Services" },
   { value: "air-duct", label: "Air Duct Cleaning" },

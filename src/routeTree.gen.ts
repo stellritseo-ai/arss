@@ -32,6 +32,8 @@ import { Route as RenovationAndFacilityUpgradesRouteImport } from './routes/reno
 import { Route as RequestInspectionRouteImport } from './routes/request-inspection'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as RichardsonTxRouteImport } from './routes/richardson-tx'
+import { Route as WaterDamageReconstructionRouteImport } from './routes/water-damage-reconstruction'
+import { Route as WaterDamageRestorationRouteImport } from './routes/water-damage-restoration'
 import { Route as WaterExtractionAndDryingRouteImport } from './routes/water-extraction-and-drying'
 import { Route as WaterproofingRouteImport } from './routes/waterproofing'
 
@@ -153,6 +155,17 @@ const RichardsonTxRoute = RichardsonTxRouteImport.update({
   path: '/richardson-tx',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WaterDamageReconstructionRoute =
+  WaterDamageReconstructionRouteImport.update({
+    id: '/water-damage-reconstruction',
+    path: '/water-damage-reconstruction',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WaterDamageRestorationRoute = WaterDamageRestorationRouteImport.update({
+  id: '/water-damage-restoration',
+  path: '/water-damage-restoration',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const WaterExtractionAndDryingRoute =
   WaterExtractionAndDryingRouteImport.update({
     id: '/water-extraction-and-drying',
@@ -189,6 +202,8 @@ export interface FileRoutesByFullPath {
   '/request-inspection': typeof RequestInspectionRoute
   '/reviews': typeof ReviewsRoute
   '/richardson-tx': typeof RichardsonTxRoute
+  '/water-damage-reconstruction': typeof WaterDamageReconstructionRoute
+  '/water-damage-restoration': typeof WaterDamageRestorationRoute
   '/water-extraction-and-drying': typeof WaterExtractionAndDryingRoute
   '/waterproofing': typeof WaterproofingRoute
 }
@@ -216,6 +231,8 @@ export interface FileRoutesByTo {
   '/request-inspection': typeof RequestInspectionRoute
   '/reviews': typeof ReviewsRoute
   '/richardson-tx': typeof RichardsonTxRoute
+  '/water-damage-reconstruction': typeof WaterDamageReconstructionRoute
+  '/water-damage-restoration': typeof WaterDamageRestorationRoute
   '/water-extraction-and-drying': typeof WaterExtractionAndDryingRoute
   '/waterproofing': typeof WaterproofingRoute
 }
@@ -244,6 +261,8 @@ export interface FileRoutesById {
   '/request-inspection': typeof RequestInspectionRoute
   '/reviews': typeof ReviewsRoute
   '/richardson-tx': typeof RichardsonTxRoute
+  '/water-damage-reconstruction': typeof WaterDamageReconstructionRoute
+  '/water-damage-restoration': typeof WaterDamageRestorationRoute
   '/water-extraction-and-drying': typeof WaterExtractionAndDryingRoute
   '/waterproofing': typeof WaterproofingRoute
 }
@@ -273,6 +292,8 @@ export interface FileRouteTypes {
     | '/request-inspection'
     | '/reviews'
     | '/richardson-tx'
+    | '/water-damage-reconstruction'
+    | '/water-damage-restoration'
     | '/water-extraction-and-drying'
     | '/waterproofing'
   fileRoutesByTo: FileRoutesByTo
@@ -300,6 +321,8 @@ export interface FileRouteTypes {
     | '/request-inspection'
     | '/reviews'
     | '/richardson-tx'
+    | '/water-damage-reconstruction'
+    | '/water-damage-restoration'
     | '/water-extraction-and-drying'
     | '/waterproofing'
   id:
@@ -327,6 +350,8 @@ export interface FileRouteTypes {
     | '/request-inspection'
     | '/reviews'
     | '/richardson-tx'
+    | '/water-damage-reconstruction'
+    | '/water-damage-restoration'
     | '/water-extraction-and-drying'
     | '/waterproofing'
   fileRoutesById: FileRoutesById
@@ -355,6 +380,8 @@ export interface RootRouteChildren {
   RequestInspectionRoute: typeof RequestInspectionRoute
   ReviewsRoute: typeof ReviewsRoute
   RichardsonTxRoute: typeof RichardsonTxRoute
+  WaterDamageReconstructionRoute: typeof WaterDamageReconstructionRoute
+  WaterDamageRestorationRoute: typeof WaterDamageRestorationRoute
   WaterExtractionAndDryingRoute: typeof WaterExtractionAndDryingRoute
   WaterproofingRoute: typeof WaterproofingRoute
 }
@@ -522,6 +549,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RichardsonTxRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/water-damage-reconstruction': {
+      id: '/water-damage-reconstruction'
+      path: '/water-damage-reconstruction'
+      fullPath: '/water-damage-reconstruction'
+      preLoaderRoute: typeof WaterDamageReconstructionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/water-damage-restoration': {
+      id: '/water-damage-restoration'
+      path: '/water-damage-restoration'
+      fullPath: '/water-damage-restoration'
+      preLoaderRoute: typeof WaterDamageRestorationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/water-extraction-and-drying': {
       id: '/water-extraction-and-drying'
       path: '/water-extraction-and-drying'
@@ -563,6 +604,8 @@ const rootRouteChildren: RootRouteChildren = {
   RequestInspectionRoute: RequestInspectionRoute,
   ReviewsRoute: ReviewsRoute,
   RichardsonTxRoute: RichardsonTxRoute,
+  WaterDamageReconstructionRoute: WaterDamageReconstructionRoute,
+  WaterDamageRestorationRoute: WaterDamageRestorationRoute,
   WaterExtractionAndDryingRoute: WaterExtractionAndDryingRoute,
   WaterproofingRoute: WaterproofingRoute,
 }

@@ -24,10 +24,10 @@ import { Header } from "./Header";
 import { Footer } from "./Footer";
 import { FloatingActions } from "./FloatingActions";
 
-import waterSplashImg from "../assets/gallery/splash.jpg";
+import waterSplashImg from "../assets/services/water-extraction-hero.jpg";
 import fireRepairImg from "../assets/gallery/fire-damage-restoration-services.jpg";
-import kitchenRemodelImg from "../assets/gallery/1678008072_en-idei-club-p-home-remodeling-dizain-28.jpg";
-import bathRemodelImg from "../assets/gallery/1679431385_en-idei-club-p-plan-renovation-dizain-krasivo-50.jpg";
+import kitchenRemodelImg from "../assets/services/remodeling-kitchen.jpg";
+import bathRemodelImg from "../assets/services/remodeling-bathroom.jpg";
 
 export interface AreaReview {
   author: string;

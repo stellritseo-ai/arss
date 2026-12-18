@@ -27,11 +27,11 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { FloatingActions } from "../components/FloatingActions";
 
-// Newly generated unbranded photorealistic structural drying showcase + clean water restoration imagery
-import waterDryingImg from "../assets/services/water-drying-detail.jpg";
-import waterSplashImg from "../assets/gallery/splash.jpg";
+// 100% Water Extraction & Drying dedicated unbranded imagery
+import waterExtractionHeroImg from "../assets/services/water-extraction-hero.jpg";
+import waterDryingImg from "../assets/services/water-extraction-drying.jpg";
+import waterCavityDryingImg from "../assets/services/water-restoration-hero.jpg";
 import moldPreventionImg from "../assets/gallery/black-Mold-services.jpg";
-import rebuildShowcaseImg from "../assets/gallery/BEST-HOME-IMPROVEMENT-IDEAS-FOR-2022.jpg";
 
 export const Route = createFileRoute("/water-extraction-and-drying")({
   head: buildPageHead({
@@ -165,7 +165,7 @@ function WaterExtractionAndDryingPage() {
       <section className="gc-hero-section">
         <div
           className="gc-hero-bg"
-          style={{ backgroundImage: `url(${waterDryingImg})` }}
+          style={{ backgroundImage: `url(${waterExtractionHeroImg})` }}
           aria-hidden="true"
         />
         <div className="gc-hero-overlay" aria-hidden="true" />
@@ -312,8 +312,8 @@ function WaterExtractionAndDryingPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={waterSplashImg}
-                  alt="Rapid emergency water extraction and standing flood water removal"
+                  src={waterExtractionHeroImg}
+                  alt="Technician extracting standing flood water from oak hardwood floors with stainless commercial wand"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">01</div>
@@ -380,8 +380,8 @@ function WaterExtractionAndDryingPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={rebuildShowcaseImg}
-                  alt="Fully restored residential interior after water drying and turnkey reconstruction"
+                  src={waterCavityDryingImg}
+                  alt="Wall cavity moisture verification and commercial HEPA air scrubbing during structural drying"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">03</div>

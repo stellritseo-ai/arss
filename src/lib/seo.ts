@@ -158,6 +158,22 @@ export const organizationSchema = {
           description: "24/7 emergency flood water extraction, thermal moisture detection, and structural drying.",
         },
       },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Water Damage Restoration",
+          description: "Complete water damage mitigation, sanitization, dehumidification, mold prevention, and insurance recovery.",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Water Damage Reconstruction",
+          description: "Turnkey post-water structural framing, drywall, flooring, cabinetry, and interior reconstruction.",
+        },
+      },
     ],
   },
   aggregateRating: {

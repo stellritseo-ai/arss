@@ -31,11 +31,10 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { FloatingActions } from "../components/FloatingActions";
 
-// Requested images from src/assets/gallery/
+// 100% General Construction dedicated unbranded imagery
 import generalConstructionImg from "../assets/gallery/General-Construction.png";
-import facilityUpgradesImg from "../assets/gallery/Renovation-and-Facility-Upgrades.png";
-import siteFramingImg from "../assets/gallery/425f8991daa4983b80659cdb66ceb253.jpg";
-import projectPlanningImg from "../assets/gallery/Depositphotos_11106229_l-2015.jpg";
+import commercialScaffoldingImg from "../assets/construction.jpg";
+import constructionPlanningImg from "../assets/services/general-construction-planning.jpg";
 
 export const Route = createFileRoute("/general-construction-services")({
   head: buildPageHead({
@@ -305,8 +304,8 @@ function GeneralConstructionServicesPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={siteFramingImg}
-                  alt="Comprehensive Project Management by ARSS Construction"
+                  src={constructionPlanningImg}
+                  alt="Construction superintendent reviewing architectural blueprints inside steel-framed commercial building"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">01</div>
@@ -375,8 +374,8 @@ function GeneralConstructionServicesPage() {
             <div className="gc-pillar-card">
               <div className="gc-pillar-img-wrap">
                 <img
-                  src={facilityUpgradesImg}
-                  alt="Timely and Budget-Friendly Solutions by ARSS Construction"
+                  src={commercialScaffoldingImg}
+                  alt="Multi-story commercial structural construction and scaffolding managed by ARSS Construction"
                   className="gc-pillar-img"
                 />
                 <div className="gc-pillar-num-badge">03</div>
@@ -448,8 +447,8 @@ function GeneralConstructionServicesPage() {
           <div className="gc-eval-card">
             <div className="gc-eval-img-col">
               <img
-                src={projectPlanningImg}
-                alt="Pre-construction structural evaluation and inspection by ARSS Construction"
+                src={constructionPlanningImg}
+                alt="Pre-construction blueprint evaluation and commercial site inspection by ARSS Construction"
                 className="gc-eval-img"
               />
               <div className="gc-eval-img-overlay" />

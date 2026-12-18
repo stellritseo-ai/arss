@@ -30,13 +30,11 @@ import { Header } from "../components/Header";
 import { Footer } from "../components/Footer";
 import { FloatingActions } from "../components/FloatingActions";
 
-// Requested images from src/assets/gallery/
-import heroLivingImg from "../assets/gallery/Fireplace-Sofas-Living-Room-Beams-High-Ceiling-Mid-Century-House-Lincoln-Massachusetts.jpg";
-import bestHomeImg from "../assets/gallery/BEST-HOME-IMPROVEMENT-IDEAS-FOR-2022.jpg";
-import remodelingDizainImg from "../assets/gallery/1678008072_en-idei-club-p-home-remodeling-dizain-28.jpg";
-import planRenovationImg from "../assets/gallery/1679431385_en-idei-club-p-plan-renovation-dizain-krasivo-50.jpg";
-import siteInteriorImg from "../assets/gallery/425f8991daa4983b80659cdb66ceb253.jpg";
-import luxuryBasementImg from "../assets/gallery/bigstock-Basement-in-luxury-home-with-b-18131438-2048x1365-1.jpg";
+// 100% Renovation & Facility Upgrades dedicated unbranded imagery
+import facilityHeroImg from "../assets/services/facility-upgrade-hero.jpg";
+import facilityCorridorImg from "../assets/services/facility-upgrade-corridor.jpg";
+import commercialOfficeUpgradeImg from "../assets/remodel.jpg";
+import commercialPlanningImg from "../assets/services/general-construction-planning.jpg";
 
 export const Route = createFileRoute("/renovation-and-facility-upgrades")({
   head: buildPageHead({
@@ -154,7 +152,7 @@ function RenovationAndFacilityUpgradesPage() {
       <section className="rfu-hero-section">
         <div
           className="rfu-hero-bg"
-          style={{ backgroundImage: `url(${heroLivingImg})` }}
+          style={{ backgroundImage: `url(${facilityHeroImg})` }}
           aria-hidden="true"
         />
         <div className="rfu-hero-overlay" aria-hidden="true" />
@@ -260,12 +258,12 @@ function RenovationAndFacilityUpgradesPage() {
               </div>
             </div>
 
-            {/* Right Column: Visual Showcase featuring BEST-HOME-IMPROVEMENT-IDEAS-FOR-2022.jpg */}
+            {/* Right Column: Visual Showcase */}
             <div className="rfu-story-media">
               <div className="rfu-media-frame">
                 <img
-                  src={bestHomeImg}
-                  alt="Modern interior facility renovation and architectural upgrade by ARSS Construction"
+                  src={facilityHeroImg}
+                  alt="Modernized public civic center and commercial facility lobby upgrade by ARSS Construction"
                   className="rfu-media-img"
                 />
                 <div className="rfu-media-overlay" />
@@ -309,8 +307,8 @@ function RenovationAndFacilityUpgradesPage() {
             <div className="rfu-pillar-card">
               <div className="rfu-pillar-img-wrap">
                 <img
-                  src={remodelingDizainImg}
-                  alt="Modernization and Enhancements by ARSS Construction"
+                  src={facilityCorridorImg}
+                  alt="Modernized school and institutional building corridor with acoustic panels and LED lighting"
                   className="rfu-pillar-img"
                 />
                 <div className="rfu-pillar-num-badge">01</div>
@@ -344,8 +342,8 @@ function RenovationAndFacilityUpgradesPage() {
             <div className="rfu-pillar-card">
               <div className="rfu-pillar-img-wrap">
                 <img
-                  src={planRenovationImg}
-                  alt="Customized Renovation Solutions for Texas Public Projects"
+                  src={commercialOfficeUpgradeImg}
+                  alt="Customized commercial office and glass conference facility upgrade by ARSS Construction"
                   className="rfu-pillar-img"
                 />
                 <div className="rfu-pillar-num-badge">02</div>
@@ -379,8 +377,8 @@ function RenovationAndFacilityUpgradesPage() {
             <div className="rfu-pillar-card">
               <div className="rfu-pillar-img-wrap">
                 <img
-                  src={siteInteriorImg}
-                  alt="Minimal Disruption Facility Upgrades by ARSS Construction"
+                  src={commercialPlanningImg}
+                  alt="Phased minimal-disruption facility renovation management by ARSS Construction"
                   className="rfu-pillar-img"
                 />
                 <div className="rfu-pillar-num-badge">03</div>
@@ -413,14 +411,14 @@ function RenovationAndFacilityUpgradesPage() {
         </div>
       </section>
 
-      {/* 4. Luxury Space Modernization Spotlight featuring bigstock-Basement-in-luxury-home */}
+      {/* 4. Architectural Finish-Out Spotlight */}
       <section className="rfu-spotlight-section">
         <div className="rfu-container">
           <div className="rfu-spotlight-card">
             <div className="rfu-spotlight-img-col">
               <img
-                src={luxuryBasementImg}
-                alt="High-end architectural finishes, custom millwork, and luxury facility spaces by ARSS Construction"
+                src={facilityCorridorImg}
+                alt="High-end architectural finishes, acoustic panels, and modernized civic facility corridors by ARSS Construction"
                 className="rfu-spotlight-img"
               />
               <div className="rfu-spotlight-img-overlay" />
